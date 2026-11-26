@@ -1,0 +1,22 @@
+{
+  "points": 1,
+  "habits": [
+    {
+      "type": "DailyHabit",
+      "habit_id": 1,
+      "name": "jork",
+      "checkins": [
+        "2026-11-26"
+      ],
+      "created_date": "2026-11-26",
+      "target_days": 1000
+    }
+  ],
+  "mood_logs": [
+    {
+      "rating": 4,
+      "comment": "67 jork aura",
+      "log_date": "2026-11-26"
+    }
+  ]
+}
